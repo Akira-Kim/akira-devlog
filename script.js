@@ -1,3 +1,4 @@
+
 (() => {
   // ==========================================
   // TEXTOS DO SITE
@@ -20,7 +21,7 @@
       empty: "Nenhum artigo encontrado.",
       all: "Todos",
       read: "Ler artigo ↗",
-      viewProject: "Ver repositório ↗"
+      readMore: "Ler mais ↗"
     },
 
     en: {
@@ -39,7 +40,7 @@
       empty: "No articles found.",
       all: "All",
       read: "Read article ↗",
-      viewProject: "View repository ↗"
+      readMore: "Read more ↗"
     }
   };
 
@@ -47,21 +48,16 @@
   // ==========================================
   // PROJETOS
   // ==========================================
-  // As descrições são extraídas dos READMEs.
-  // Os campos fallback são usados caso o GitHub
-  // não esteja disponível ou a seção não exista.
-  // ==========================================
 
   const projects = [
     {
-      n: "Gerenciador de Turmas",
-      type: "Educational management & software engineering",
+      n: "Bilhares Simpléticos",
+      type: "Scientific computing & mathematics",
+      tags: ["Python", "Mathematics", "Simulation"],
 
-      tags: ["Python", "Flet", "SQLite"],
+      readmePage: "https://github.com/Akira-Kim/ProjetoOmega/blob/main/SimuladorBilharesSimpleticos/README.md",
 
-      url: "https://github.com/Akira-Kim/ProjetoOmega/tree/main/GerenciadorDeTurmas",
-
-      readme: "https://raw.githubusercontent.com/Akira-Kim/ProjetoOmega/main/GerenciadorDeTurmas/README.md",
+      readmeRaw: "https://raw.githubusercontent.com/Akira-Kim/ProjetoOmega/main/SimuladorBilharesSimpleticos/README.md",
 
       sections: {
         pt: "Sobre o projeto",
@@ -69,22 +65,27 @@
       },
 
       fallback: {
-        pt: "Sistema desktop para planejamento de aulas, gestão de turmas, acompanhamento individual de alunos e documentação das atividades pedagógicas.",
-        en: "Desktop application for lesson planning, classroom management, individual student tracking, and educational documentation."
+        pt: [
+          "Projeto de computação científica dedicado à simulação e visualização interativa de sistemas dinâmicos envolvendo bilhares elásticos e simpléticos.",
+          "O simulador representa trajetórias de partículas em diferentes geometrias, permitindo observar colisões, órbitas e propriedades dinâmicas."
+        ],
+        en: [
+          "Scientific computing project dedicated to the simulation and interactive visualization of dynamic systems involving elastic and symplectic billiards.",
+          "The simulator represents particle trajectories in different geometries, allowing the observation of collisions, orbits, and dynamic properties."
+        ]
       },
 
       num: "01"
     },
 
     {
-      n: "Bilhares Simpléticos",
-      type: "Scientific computing & mathematics",
+      n: "Gerenciador de Turmas",
+      type: "Educational management",
+      tags: ["Python", "Flet", "SQLite"],
 
-      tags: ["Python", "Mathematics", "Simulation"],
+      readmePage: "https://github.com/Akira-Kim/ProjetoOmega/blob/main/GerenciadorDeTurmas/README.md",
 
-      url: "https://github.com/Akira-Kim/ProjetoOmega/tree/main/SimuladorBilharesSimpleticos",
-
-      readme: "https://raw.githubusercontent.com/Akira-Kim/ProjetoOmega/main/SimuladorBilharesSimpleticos/README.md",
+      readmeRaw: "https://raw.githubusercontent.com/Akira-Kim/ProjetoOmega/main/GerenciadorDeTurmas/README.md",
 
       sections: {
         pt: "Sobre o projeto",
@@ -92,8 +93,14 @@
       },
 
       fallback: {
-        pt: "Projeto de computação científica dedicado à simulação e visualização interativa de sistemas dinâmicos envolvendo bilhares elásticos e simpléticos.",
-        en: "Scientific computing project dedicated to the simulation and interactive visualization of dynamic systems involving elastic and symplectic billiards."
+        pt: [
+          "Sistema desktop desenvolvido para auxiliar professores no planejamento de aulas, gerenciamento de turmas e acompanhamento individual de alunos.",
+          "O projeto nasceu de necessidades reais da rotina de sala de aula e evoluiu para uma aplicação funcional utilizada em ambiente de ensino."
+        ],
+        en: [
+          "Desktop application designed to support teachers with lesson planning, classroom management, and individual student tracking.",
+          "The project originated from real classroom needs and evolved into a functional application used in a teaching environment."
+        ]
       },
 
       num: "02"
@@ -101,21 +108,26 @@
 
     {
       n: "Sexta-feira",
-      type: "AI experimentation & personal assistant",
-
+      type: "Personal AI assistant",
       tags: ["Python", "AI", "Agents"],
 
-      url: "https://github.com/Akira-Kim/Sexta-feira",
+      readmePage: "https://github.com/Akira-Kim/Sexta-feira/blob/main/README.md",
 
-      readme: "https://raw.githubusercontent.com/Akira-Kim/Sexta-feira/main/README.md",
+      readmeRaw: "https://raw.githubusercontent.com/Akira-Kim/Sexta-feira/main/README.md",
 
       sections: {
         pt: "Sexta-feira"
       },
 
       fallback: {
-        pt: "Laboratório pessoal para desenvolver e experimentar uma assistente de IA com ferramentas, memória, autonomia controlada e integração com a rotina.",
-        en: "Personal laboratory for developing and experimenting with an AI assistant featuring tools, memory, controlled autonomy, and workflow integration."
+        pt: [
+          "Laboratório pessoal para construir e experimentar uma assistente de inteligência artificial própria.",
+          "O projeto explora agentes, ferramentas, memória, autonomia controlada e integração com atividades do dia a dia."
+        ],
+        en: [
+          "Personal laboratory for building and experimenting with a custom AI assistant.",
+          "The project explores agents, tools, memory, controlled autonomy, and integration with everyday activities."
+        ]
       },
 
       num: "03"
@@ -124,21 +136,26 @@
     {
       n: "Ctrl-Play",
       type: "Programming & robotics education",
-
       tags: ["Programming", "Robotics", "Education"],
 
-      url: "https://github.com/Akira-Kim/Ctrl-Play",
+      readmePage: "https://github.com/Akira-Kim/Ctrl-Play/blob/main/README.md",
 
-      readme: "https://raw.githubusercontent.com/Akira-Kim/Ctrl-Play/main/README.md",
+      readmeRaw: "https://raw.githubusercontent.com/Akira-Kim/Ctrl-Play/main/README.md",
 
       sections: {
-        pt: "Ctrl-Play",
-        en: "English Version"
+        pt: "Sobre o repositório",
+        en: "About"
       },
 
       fallback: {
-        pt: "Portfólio de aulas, projetos, eventos e experiências desenvolvidos no ensino de programação e robótica.",
-        en: "Portfolio of lessons, projects, events, and experiences in programming and robotics education."
+        pt: [
+          "Repositório dedicado ao registro e à organização de experiências, projetos e materiais desenvolvidos no contexto do ensino de programação e robótica.",
+          "Reúne aulas, atividades educacionais, projetos profissionais, eventos apresentados e ideias para futuras experiências de aprendizagem."
+        ],
+        en: [
+          "A repository dedicated to documenting educational experiences, projects, and materials related to programming and robotics education.",
+          "It brings together lessons, educational activities, professional projects, events, and ideas for future learning experiences."
+        ]
       },
 
       num: "04"
@@ -147,12 +164,11 @@
     {
       n: "Smart Wood Studio",
       type: "Model import & lightweight editing",
+      tags: ["2D / 3D", "Interoperability", "Nesting"],
 
-      tags: ["3D Models", "Interoperability", "Nesting"],
+      readmePage: "https://github.com/Akira-Kim/Smart_Wood/blob/main/README.md",
 
-      url: "https://github.com/Akira-Kim/Smart_Wood",
-
-      readme: "https://raw.githubusercontent.com/Akira-Kim/Smart_Wood/main/README.md",
+      readmeRaw: "https://raw.githubusercontent.com/Akira-Kim/Smart_Wood/main/README.md",
 
       sections: {
         pt: "Visão geral",
@@ -160,8 +176,14 @@
       },
 
       fallback: {
-        pt: "Plataforma web planejada para importar, visualizar, organizar, ajustar e preparar modelos 2D e 3D.",
-        en: "Planned web platform for importing, viewing, organizing, editing, and preparing 2D and 3D models."
+        pt: [
+          "Plataforma web para importar, visualizar, organizar, ajustar e preparar modelos 2D e 3D.",
+          "A proposta é conectar arquivos produzidos em diferentes ferramentas, permitindo edição simples, validação de geometrias e preparação de layouts."
+        ],
+        en: [
+          "Web platform for importing, viewing, organizing, adjusting, and preparing 2D and 3D models.",
+          "The project aims to connect files created in different tools through lightweight editing, geometry validation, and layout preparation."
+        ]
       },
 
       num: "05"
@@ -170,7 +192,7 @@
 
 
   // ==========================================
-  // ESTADO DO SITE
+  // ESTADO E SELETORES
   // ==========================================
 
   let lang = "pt";
@@ -195,10 +217,6 @@
   }
 
 
-  // ==========================================
-  // LEITURA DOS READMEs
-  // ==========================================
-
   function normalizeHeading(value) {
     return value
       .toLowerCase()
@@ -209,7 +227,10 @@
   }
 
 
-  // Remove formatação Markdown e HTML simples.
+  // ==========================================
+  // LIMPEZA DO MARKDOWN
+  // ==========================================
+
   function cleanMarkdown(text) {
     return text
       .replace(/<!--[\s\S]*?-->/g, " ")
@@ -231,9 +252,12 @@
   }
 
 
-  // Encontra o primeiro parágrafo após uma seção.
-  function extractReadmeDescription(markdown, heading) {
-    if (!heading) return "";
+  // ==========================================
+  // EXTRAÇÃO DOS PRIMEIROS PARÁGRAFOS
+  // ==========================================
+
+  function extractReadmeParagraphs(markdown, heading, maxParagraphs = 2) {
+    if (!heading) return [];
 
     const lines = markdown.split(/\r?\n/);
     const target = normalizeHeading(heading);
@@ -245,64 +269,106 @@
         normalizeHeading(match[1]) === target;
     });
 
-    if (start === -1) return "";
+    if (start === -1) return [];
 
-    const paragraph = [];
+    const paragraphs = [];
+    let current = [];
 
     for (let i = start + 1; i < lines.length; i++) {
       const line = lines[i].trim();
 
       if (!line) {
-        if (paragraph.length > 0) break;
+        if (current.length) {
+          paragraphs.push(cleanMarkdown(current.join(" ")));
+          current = [];
+
+          if (paragraphs.length >= maxParagraphs) {
+            break;
+          }
+        }
+
         continue;
       }
 
+      // Encerra ao encontrar outra seção.
+      if (/^#{1,6}\s+/.test(line)) {
+        if (current.length) {
+          paragraphs.push(cleanMarkdown(current.join(" ")));
+        }
+        break;
+      }
+
+      // Encerra em divisores.
       if (/^---+$/.test(line)) {
-        if (paragraph.length > 0) break;
+        if (current.length) {
+          paragraphs.push(cleanMarkdown(current.join(" ")));
+        }
+        break;
+      }
+
+      // Ignora imagens, badges, tabelas e HTML.
+      if (
+        /^!\[/.test(line) ||
+        /^\[!\[/.test(line) ||
+        /^</.test(line) ||
+        /^\|/.test(line) ||
+        /^\[!\w/.test(line)
+      ) {
         continue;
       }
 
-      // Ignora subtítulos até encontrar o primeiro parágrafo.
-      if (/^#{1,6}\s+/.test(line)) continue;
+      // Ignora identificação de idiomas.
+      if (/^\*\*Português\s*\|\s*English\*\*/i.test(line)) {
+        continue;
+      }
 
-      // Ignora imagens, HTML e tabelas.
-      if (/^!\[|^<|^\|/.test(line)) continue;
-
-      paragraph.push(line);
+      current.push(line);
     }
 
-    return cleanMarkdown(paragraph.join(" "));
+    if (current.length && paragraphs.length < maxParagraphs) {
+      paragraphs.push(cleanMarkdown(current.join(" ")));
+    }
+
+    return paragraphs.filter(Boolean).slice(0, maxParagraphs);
   }
 
 
-  // Limita o tamanho das descrições nos cartões.
-  function limitDescription(text, maxLength = 260) {
-    if (!text || text.length <= maxLength) {
-      return text;
+  // ==========================================
+  // PREPARAÇÃO DO TEXTO DOS CARTÕES
+  // ==========================================
+
+  function limitParagraphs(paragraphs, maxLength = 560) {
+    const result = [];
+    let remaining = maxLength;
+
+    for (const paragraph of paragraphs) {
+      if (remaining <= 0) break;
+
+      if (paragraph.length <= remaining) {
+        result.push(paragraph);
+        remaining -= paragraph.length;
+      } else {
+        let shortened = paragraph.slice(0, remaining);
+        shortened = shortened.replace(/\s+\S*$/, "");
+
+        result.push(shortened.trim() + "…");
+        break;
+      }
     }
 
-    const shortened = text.slice(0, maxLength);
-
-    const sentenceEnd = Math.max(
-      shortened.lastIndexOf(". "),
-      shortened.lastIndexOf("! "),
-      shortened.lastIndexOf("? ")
-    );
-
-    if (sentenceEnd > 120) {
-      return shortened.slice(0, sentenceEnd + 1);
-    }
-
-    return shortened.replace(/\s+\S*$/, "") + "…";
+    return result;
   }
 
 
-  // Busca todos os READMEs e prepara as descrições.
+  // ==========================================
+  // CARREGAMENTO DOS READMEs
+  // ==========================================
+
   async function loadProjectDescriptions() {
     await Promise.all(
       projects.map(async (project) => {
         try {
-          const response = await fetch(project.readme, {
+          const response = await fetch(project.readmeRaw, {
             cache: "no-cache"
           });
 
@@ -312,31 +378,33 @@
 
           const markdown = await response.text();
 
-          const pt = extractReadmeDescription(
+          const pt = extractReadmeParagraphs(
             markdown,
-            project.sections.pt
+            project.sections.pt,
+            2
           );
 
           const en = project.sections.en
-            ? extractReadmeDescription(
+            ? extractReadmeParagraphs(
                 markdown,
-                project.sections.en
+                project.sections.en,
+                2
               )
-            : "";
+            : [];
 
           project.description = {
-            pt: limitDescription(
-              pt || project.fallback.pt
+            pt: limitParagraphs(
+              pt.length ? pt : project.fallback.pt
             ),
 
-            en: limitDescription(
-              en || project.fallback.en
+            en: limitParagraphs(
+              en.length ? en : project.fallback.en
             )
           };
 
         } catch (error) {
           console.warn(
-            `Não foi possível carregar o README de ${project.n}:`,
+            `Erro ao carregar README de ${project.n}:`,
             error
           );
 
@@ -348,23 +416,23 @@
       })
     );
 
-    // Atualiza os cartões depois de carregar os projetos.
     renderProjects();
   }
 
 
   // ==========================================
-  // RENDERIZAÇÃO DOS PROJETOS
+  // CARDS DE PRÉ-VISUALIZAÇÃO DOS PROJETOS
   // ==========================================
 
   function renderProjects() {
     $("#projectGrid").innerHTML = projects.map((p) => {
-      const description =
+      const paragraphs =
         p.description?.[lang] ||
         p.fallback[lang];
 
       return `
         <article class="project">
+
           <div class="project-top">
             <span>${p.num} / PROJECT</span>
             <span>↗</span>
@@ -372,7 +440,15 @@
 
           <h3>${esc(p.n)}</h3>
 
-          <p>${esc(description)}</p>
+          <p class="project-type">
+            ${esc(p.type)}
+          </p>
+
+          <div class="project-description">
+            ${paragraphs.map((paragraph) => `
+              <p>${esc(paragraph)}</p>
+            `).join("")}
+          </div>
 
           <div class="stack">
             ${p.tags.map((tag) => `
@@ -381,12 +457,14 @@
           </div>
 
           <a
-            href="${esc(p.url)}"
+            href="${esc(p.readmePage)}"
             target="_blank"
             rel="noopener noreferrer"
+            class="project-more"
           >
-            ${copy[lang].viewProject}
+            ${copy[lang].readMore}
           </a>
+
         </article>
       `;
     }).join("");
@@ -424,24 +502,43 @@
 
 
   // ==========================================
+  // ORDENAÇÃO DE POSTS
+  // ==========================================
+
+  function getPostTimestamp(date) {
+    const timestamp = Date.parse(`${date}T12:00:00`);
+
+    // Datas inválidas ficam no final da lista.
+    return Number.isNaN(timestamp) ? 0 : timestamp;
+  }
+
+
+  // ==========================================
   // ARTIGOS DO DEVLOG
   // ==========================================
 
   function renderPosts() {
     const q = $("#search").value.trim().toLowerCase();
 
-    const list = DEVLOG_POSTS.filter((p) => {
-      const title = p.title[lang] || "";
-      const excerpt = p.excerpt[lang] || "";
+    const list = DEVLOG_POSTS
+      .filter((p) => {
+        const title = p.title[lang] || "";
+        const excerpt = p.excerpt[lang] || "";
 
-      return (
-        (cat === "all" || p.category === cat) &&
-        [title, excerpt, p.category]
-          .join(" ")
-          .toLowerCase()
-          .includes(q)
-      );
-    });
+        return (
+          (cat === "all" || p.category === cat) &&
+          [title, excerpt, p.category]
+            .join(" ")
+            .toLowerCase()
+            .includes(q)
+        );
+      })
+
+      // Mais recentes primeiro.
+      .sort((a, b) => {
+        return getPostTimestamp(b.date) -
+               getPostTimestamp(a.date);
+      });
 
     $("#posts").innerHTML = list.map((p) => `
       <article
@@ -495,10 +592,7 @@
       element.addEventListener("click", go);
 
       element.addEventListener("keydown", (event) => {
-        if (
-          event.key === "Enter" ||
-          event.key === " "
-        ) {
+        if (event.key === "Enter" || event.key === " ") {
           event.preventDefault();
           go();
         }
@@ -508,7 +602,7 @@
 
 
   // ==========================================
-  // LEITURA DE UM ARTIGO
+  // LEITOR DE ARTIGOS
   // ==========================================
 
   function openPost(id) {
@@ -555,7 +649,7 @@
       }
     });
 
-    // Textos que possuem HTML.
+    // Textos que contêm HTML.
     document.querySelectorAll("[data-t-html]").forEach((element) => {
       const value = copy[lang][element.dataset.tHtml];
 
@@ -573,7 +667,6 @@
       }
     });
 
-    // Texto do botão de idioma.
     $("#language").textContent =
       lang === "pt" ? "EN" : "PT";
 
@@ -610,12 +703,13 @@
 
   $("#year").textContent = new Date().getFullYear();
 
-  // Renderiza imediatamente usando descrições alternativas.
+  // Exibe os cartões imediatamente com textos alternativos.
   renderProjects();
 
-  // Atualiza os cartões assim que os READMEs forem carregados.
+  // Busca os primeiros parágrafos dos READMEs.
   loadProjectDescriptions();
 
+  // Inicializa artigos e filtros.
   renderFilters();
   renderPosts();
 
